@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harsha Grands | Premium Multi-Function Hall</title>
+  <meta name="description"
+    content="Harsha Grands - A premium multi-function hall in Angallu, Madanapalle for weddings, receptions, and corporate events." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./indian-animations.css">
+</head>
+
+<body>
+  <div id="app">
+    <!-- PREMIUM HEADER: top contact strip + brand row with centered nav + CTAs -->
+    <header class="header header-premium variant-maroon">
+      <div class="header-top">
+        <div class="container header-top-inner">
+          <div class="top-contact">
+            <span class="top-phone">📞 +91 98765 43210</span>
+            <span class="top-sep">|</span>
+            <a href="mailto:info@harshagrands.com" class="top-email">✉️ info@harshagrands.com</a>
+          </div>
+          <div class="top-actions">
+            <a href="#gallery" class="top-link">Gallery</a>
+            <a href="#contact" class="top-link">Enquire</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="header-main">
+        <div class="container header-container premium-row">
+          <div class="brand-wrap">
+            <a href="#home" class="brand-link" aria-label="Harsha Grands Home">
+              <span class="crest">
+                <!-- small inline crest (uses logo.png if present) -->
+                <img src="./logo.png" alt="Harsha Grands crest" style="height:56px; width:auto; display:block; object-fit:contain;" />
+              </span>
+              <span class="brand-text">
+                <span class="brand-wordmark">HARSHA GRANDS</span>
+                <span class="brand-sub">PREMIUM MULTI-FUNCTION HALL</span>
+              </span>
+            </a>
+          </div>
+
+          <nav id="mobileNav" class="nav nav-primary" aria-label="Primary Navigation">
+            <ul class="nav-list nav-center">
+              <li><a href="#home" class="nav-link">Home</a></li>
+              <li><a href="#about" class="nav-link">About</a></li>
+              <li><a href="#services" class="nav-link">Halls</a></li>
+              <li><a href="#gallery" class="nav-link">Gallery</a></li>
+              <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="header-actions">
+            <a href="#services" class="btn cta-outline" aria-label="View Halls">VIEW HALLS</a>
+            <a href="#contact" class="btn cta-primary" aria-label="Book Now">BOOK NOW</a>
+            <button class="mobile-menu-btn" aria-label="Toggle menu" aria-controls="mobileNav" aria-expanded="false">
+              <span></span>
+              <span></span>
+              <span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <h1 class="hero-title">Celebrate in <span class="highlight gold-shimmer">Elegance</span></h1>
+          <p class="hero-subtitle">The premier destination for your most cherished moments in Angallu, Madanapalle.</p>
+          <a href="#contact" class="btn btn-primary diya-glow">Book Your Date</a>
+        </div>
+        <div class="hero-overlay"></div>
+      </section>
+
+      <section id="about" class="section about animate-on-scroll slide-in-left">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">About Us</h2>
+            <p class="section-subtitle">Where memories are crafted with perfection.</p>
+          </div>
+          <div class="about-content">
+            <div class="about-text">
+              <p>Welcome to Harsha Grands, a symbol of luxury and sophistication in Angallu. We understand that every
+                event is a unique story waiting to be told. Our multi-function halls are designed to provide the
+                perfect
+                canvas for your weddings, receptions, corporate gatherings, and family celebrations.</p>
+              <p>With state-of-the-art facilities, exquisite interiors, and a dedicated team, we ensure your special
+                day
+                is nothing short of spectacular.</p>
+            </div>
+            <div class="about-image">
+              <div class="img-placeholder">About Image</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section services animate-on-scroll zoom-in">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Our Halls</h2>
+            <p class="section-subtitle">Versatile spaces for every occasion.</p>
+          </div>
+          <div class="services-grid">
+            <div class="service-card animate-on-scroll fade-in-up delay-100">
+              <div class="card-image">
+                <div class="img-placeholder">Grand Wedding Hall</div>
+              </div>
+              <div class="card-content">
+                <h3>Grand Wedding Hall</h3>
+                <p>Spacious and majestic, perfect for grand weddings and large receptions. Accommodates up to 1000
+                  guests.</p>
+              </div>
+            </div>
+            <div class="service-card animate-on-scroll fade-in-up delay-200">
+              <div class="card-image">
+                <div class="img-placeholder">Elegant Banquet Hall</div>
+              </div>
+              <div class="card-content">
+                <h3>Elegant Banquet Hall</h3>
+                <p>Intimate and stylish, ideal for engagement parties, birthday celebrations, and corporate events.
+                </p>
+              </div>
+            </div>
+            <div class="service-card animate-on-scroll fade-in-up delay-300">
+              <div class="card-image">
+                <div class="img-placeholder">Spacious Dining Hall</div>
+              </div>
+              <div class="card-content">
+                <h3>Spacious Dining Hall</h3>
+                <p>A hygienic and comfortable dining space to serve your guests a sumptuous feast.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section gallery animate-on-scroll fade-in">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Gallery</h2>
+            <p class="section-subtitle">A glimpse into our world.</p>
+          </div>
+          <div class="gallery-grid">
+            <div class="gallery-item animate-on-scroll zoom-in delay-100">
+              <div class="img-placeholder">Gallery 1</div>
+            </div>
+            <div class="gallery-item animate-on-scroll zoom-in delay-200">
+              <div class="img-placeholder">Gallery 2</div>
+            </div>
+            <div class="gallery-item animate-on-scroll zoom-in delay-300">
+              <div class="img-placeholder">Gallery 3</div>
+            </div>
+            <div class="gallery-item animate-on-scroll zoom-in delay-100">
+              <div class="img-placeholder">Gallery 4</div>
+            </div>
+            <div class="gallery-item animate-on-scroll zoom-in delay-200">
+              <div class="img-placeholder">Gallery 5</div>
+            </div>
+            <div class="gallery-item animate-on-scroll zoom-in delay-300">
+              <div class="img-placeholder">Gallery 6</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact animate-on-scroll slide-in-right">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">Let's plan your event together.</p>
+          </div>
+          <div class="contact-wrapper">
+            <div class="contact-info">
+              <div class="info-item">
+                <h3>Address</h3>
+                <p>Harsha Grands, Near [Landmark], Angallu, Madanapalle, Andhra Pradesh - 517325</p>
+              </div>
+              <div class="info-item">
+                <h3>Phone</h3>
+                <p>+91 98765 43210</p>
+                <p>+91 12345 67890</p>
+              </div>
+              <div class="info-item">
+                <h3>Email</h3>
+                <p>info@harshagrands.com</p>
+              </div>
+            </div>
+            <form class="contact-form">
+              <div class="form-group">
+                <input type="text" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <input type="email" placeholder="Your Email" required>
+              </div>
+              <div class="form-group">
+                <input type="tel" placeholder="Phone Number" required>
+              </div>
+              <div class="form-group">
+                <textarea placeholder="Message / Event Details" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary diya-glow">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2024 Harsha Grands. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>

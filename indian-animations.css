@@ -1,0 +1,314 @@
+/* Traditional Indian Decorative Animations */
+
+/* Rangoli/Mandala Pattern Background */
+@keyframes mandalaRotate {
+    from {
+        transform: rotate(0deg) scale(1);
+    }
+
+    to {
+        transform: rotate(360deg) scale(1.1);
+    }
+}
+
+.section-header::before {
+    content: '✦';
+    position: absolute;
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 3rem;
+    color: var(--color-accent);
+    animation: mandalaRotate 20s linear infinite;
+    opacity: 0.3;
+}
+
+/* Gold Shimmer Effect */
+@keyframes goldShimmer {
+
+    0%,
+    100% {
+        background-position: -200% center;
+    }
+
+    50% {
+        background-position: 200% center;
+    }
+}
+
+.gold-shimmer {
+    background: linear-gradient(90deg,
+            var(--color-accent) 0%,
+            var(--color-white) 50%,
+            var(--color-accent) 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: goldShimmer 3s ease-in-out infinite;
+}
+
+/* Diya (Lamp) Glow Effect */
+@keyframes diyaGlow {
+
+    0%,
+    100% {
+        box-shadow: 0 0 20px rgba(212, 175, 55, 0.4),
+            0 0 40px rgba(212, 175, 55, 0.2),
+            inset 0 0 20px rgba(212, 175, 55, 0.1);
+    }
+
+    50% {
+        box-shadow: 0 0 30px rgba(212, 175, 55, 0.6),
+            0 0 60px rgba(212, 175, 55, 0.3),
+            inset 0 0 30px rgba(212, 175, 55, 0.2);
+    }
+}
+
+.diya-glow {
+    animation: diyaGlow 2s ease-in-out infinite;
+}
+
+/* Traditional Border Patterns */
+.traditional-border-top {
+    position: relative;
+}
+
+.traditional-border-top::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: repeating-linear-gradient(90deg,
+            var(--color-primary) 0px,
+            var(--color-primary) 10px,
+            var(--color-accent) 10px,
+            var(--color-accent) 20px);
+    animation: borderSlide 10s linear infinite;
+}
+
+@keyframes borderSlide {
+    from {
+        background-position: 0 0;
+    }
+
+    to {
+        background-position: 100px 0;
+    }
+}
+
+/* Flower Petal Fall */
+@keyframes petalFall {
+    0% {
+        transform: translateY(-100%) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.petal {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: radial-gradient(circle, var(--color-accent), var(--color-primary));
+    border-radius: 50% 0;
+    opacity: 0.6;
+    animation: petalFall 8s linear infinite;
+}
+
+/* Mehndi Pattern SVG Animation */
+@keyframes mehendiDraw {
+    from {
+        stroke-dashoffset: 1000;
+    }
+
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+.mehndi-pattern {
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 1000;
+    animation: mehendiDraw 5s ease-out forwards;
+}
+
+/* Gold Particle Effect */
+@keyframes goldParticle {
+    0% {
+        transform: translateY(0) scale(0);
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-100px) scale(1);
+        opacity: 0;
+    }
+}
+
+.gold-particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: var(--color-accent);
+    border-radius: 50%;
+    animation: goldParticle 3s ease-out infinite;
+}
+
+/* Peacock Feather Wave (for backgrounds) */
+@keyframes peacockWave {
+
+    0%,
+    100% {
+        transform: translateX(0) rotateY(0deg);
+    }
+
+    50% {
+        transform: translateX(20px) rotateY(10deg);
+    }
+}
+
+/* Traditional Kolam/Rangoli Dots */
+.rangoli-dots {
+    position: relative;
+}
+
+.rangoli-dots::after {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: var(--color-accent);
+    border-radius: 50%;
+    box-shadow:
+        20px 20px 0 var(--color-accent),
+        -20px 20px 0 var(--color-accent),
+        20px -20px 0 var(--color-accent),
+        -20px -20px 0 var(--color-accent),
+        40px 0 0 var(--color-primary),
+        -40px 0 0 var(--color-primary),
+        0 40px 0 var(--color-primary),
+        0 -40px 0 var(--color-primary);
+    animation: mandalaRotate 15s linear infinite;
+    opacity: 0.1;
+    top: 50%;
+    left: 50%;
+}
+
+/* Sacred Om Symbol Pulse */
+@keyframes omPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.5));
+    }
+
+    50% {
+        transform: scale(1.05);
+        filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.8));
+    }
+}
+
+/* Ghungroo (Bell) Sparkle */
+@keyframes bellSparkle {
+
+    0%,
+    100% {
+        opacity: 0.3;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.2);
+    }
+}
+
+.ghungroo-sparkle {
+    width: 6px;
+    height: 6px;
+    background: var(--color-accent);
+    border-radius: 50%;
+    animation: bellSparkle 1.5s ease-in-out infinite;
+}
+
+/* Apply to existing elements */
+.section-title {
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--color-accent), transparent);
+    animation: goldShimmer 2s ease-in-out infinite;
+}
+
+.btn-primary::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 0;
+    height: 0;
+    background: radial-gradient(circle, rgba(212, 175, 55, 0.4), transparent);
+    border-radius: 50%;
+    transition: width 0.6s, height 0.6s;
+}
+
+.btn-primary:hover::after {
+    width: 300px;
+    height: 300px;
+}
+
+/* Card Enter with Traditional Feel */
+.service-card {
+    position: relative;
+    overflow: visible !important;
+}
+
+.service-card::after {
+    content: '❀';
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    font-size: 2rem;
+    color: var(--color-accent);
+    opacity: 0;
+    transform: rotate(0deg) scale(0);
+    transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.service-card:hover::after {
+    opacity: 1;
+    transform: rotate(360deg) scale(1);
+}
+
+/* Kalash (Sacred Pot) Top Decoration */
+.hero::after {
+    content: '🪔';
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 3rem;
+    animation: diyaGlow 2s ease-in-out infinite;
+    filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.6));
+}

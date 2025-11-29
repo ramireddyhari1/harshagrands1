@@ -1,0 +1,48 @@
+/* Modern Button Styles */
+
+:root {
+    --btn-font-family: 'Poppins', sans-serif;
+    --btn-font-size: 16px;
+    --btn-font-weight: 600;
+    --btn-letter-spacing: 1px;
+    --btn-border-radius: 8px;
+    --btn-padding: 15px 30px;
+    --btn-transition: all 0.3s ease;
+}
+
+.btn {
+    font-family: var(--btn-font-family);
+    font-size: var(--btn-font-size);
+    font-weight: var(--btn-font-weight);
+    letter-spacing: var(--btn-letter-spacing);
+    border-radius: var(--btn-border-radius);
+    padding: var(--btn-padding);
+    transition: var(--btn-transition);
+    cursor: pointer;
+    border: none;
+    text-transform: uppercase;
+}
+
+.btn-primary, .cta-primary {
+    background-image: linear-gradient(to right, #8a2387, #e94057, #f27121);
+    color: white;
+    box-shadow: 0 4px 15px 0 rgba(233, 64, 87, 0.3);
+}
+
+.btn-primary:hover, .cta-primary:hover {
+    background-image: linear-gradient(to right, #f27121, #e94057, #8a2387);
+    box-shadow: 0 4px 20px 0 rgba(233, 64, 87, 0.5);
+    transform: translateY(-2px);
+}
+
+.btn-outline, .cta-outline {
+    background-color: transparent;
+    color: #e94057;
+    border: 2px solid #e94057;
+}
+
+.btn-outline:hover, .cta-outline:hover {
+    background-color: #e94057;
+    color: white;
+    transform: translateY(-2px);
+}

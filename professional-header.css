@@ -1,0 +1,126 @@
+/* OPTIMIZED PROFESSIONAL HEADER - COMPACT & REFINED */
+
+.top-phone,
+.top-email {
+    font-size: 0.8rem;
+    color: #5a4a42;
+}
+
+.top-link {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Compact Main Header */
+.header-main {
+    background: var(--color-white) !important;
+    padding: 0.85rem 0 !important;
+    border-bottom: none !important;
+}
+
+.header-container {
+    gap: 2rem !important;
+}
+
+/* Optimized Brand/Logo Section */
+.brand-wrap {
+    flex-shrink: 0;
+}
+
+.brand-link {
+    gap: 0.8rem !important;
+}
+
+.crest img {
+    height: 50px !important;
+    width: auto;
+}
+
+.brand-wordmark {
+    font-size: 1.35rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px !important;
+    color: var(--color-primary) !important;
+    line-height: 1.1 !important;
+}
+
+.brand-sub {
+    font-size: 0.6rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 2px !important;
+    color: var(--color-accent) !important;
+    text-transform: uppercase;
+    margin-top: 0.15rem;
+}
+
+/* Refined Navigation */
+.nav {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-list {
+    gap: 2.3rem !important;
+}
+
+.nav-link {
+    font-family: var(--font-heading);
+    font-size: 0.92rem !important;
+    font-size: 0.75rem !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.8px !important;
+    border: 2px solid var(--color-accent) !important;
+    border-radius: 3px !important;
+}
+
+.cta-primary {
+    padding: 0.6rem 1.5rem !important;
+    font-size: 0.75rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.8px !important;
+    background: var(--color-primary) !important;
+    border: 2px solid var(--color-primary) !important;
+    color: var(--color-accent) !important;
+    border-radius: 3px !important;
+}
+
+.cta-primary:hover {
+    background: var(--color-secondary) !important;
+    border-color: var(--color-secondary) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 12px rgba(128, 0, 0, 0.2) !important;
+}
+
+.cta-outline:hover {
+    background: var(--color-accent) !important;
+    color: var(--color-white) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 10px rgba(212, 175, 55, 0.2) !important;
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+    .header-top {
+        padding: 6px 0 !important;
+        font-size: 0.75rem !important;
+    }
+
+    .brand-wordmark {
+        font-size: 1.2rem !important;
+    }
+
+    .brand-sub {
+        font-size: 0.55rem !important;
+    }
+
+    .crest img {
+        height: 45px !important;
+    }
+}
+
+/* Overall Header Height Reduction */
+.header {
+    /* Header is now more compact with reduced padding throughout */
+}
